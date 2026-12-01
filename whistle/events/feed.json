@@ -5,7 +5,7 @@
  "id": "whistle.events",
  "name": "Whistle events",
  "author": "Whistle",
- "updated": "2026-11-24T12:30:00Z",
+ "updated": "2026-12-01T12:30:00Z",
  "description": "Big Matches and event tournaments.",
  "teams": [
   {
@@ -384,6 +384,35 @@
     "Chapman",
     "Owen"
    ]
+  },
+  {
+   "id": "manchester-blue",
+   "name": "Manchester Blue",
+   "short": "MBL",
+   "rating": 90,
+   "edge": 0.45,
+   "kit": {
+    "shirt": "#6cabdd",
+    "shorts": "#ffffff",
+    "accent": "#1c2c5b"
+   },
+   "names": [
+    "Taylor",
+    "Evans",
+    "Walker",
+    "Roberts",
+    "Wood",
+    "Hall",
+    "Green",
+    "Ellis",
+    "Palmer",
+    "Booth",
+    "Hunt",
+    "Marsh",
+    "Lowe",
+    "Stone",
+    "Reid"
+   ]
   }
  ],
  "tournaments": [
@@ -410,7 +439,7 @@
      "stage": "Play-off",
      "date": "9 Dec",
      "venue": "Doha",
-     "home": "W:sa-final",
+     "home": "sao-paulo-green",
      "away": "toluca"
     },
     {
@@ -493,7 +522,11 @@
    "venue": "Montevideo",
    "crowd": 60000,
    "knockout": true,
-   "stakes": 1.0
+   "stakes": 1.0,
+   "result": {
+    "home": 1,
+    "away": 0
+   }
   },
   {
    "id": "br-final-day-2026",
@@ -515,6 +548,28 @@
    "stage": "League",
    "venue": "London",
    "crowd": 62000,
+   "stakes": 0.9
+  },
+  {
+   "id": "barca-manchester-2026",
+   "home": "barcelona",
+   "away": "manchester-blue",
+   "kickoff": "2026-12-08T20:00:00Z",
+   "comp": "European night",
+   "stage": "League phase",
+   "venue": "Barcelona",
+   "crowd": 90000,
+   "stakes": 0.85
+  },
+  {
+   "id": "london-madrid-2026",
+   "home": "london-red",
+   "away": "madrid-white",
+   "kickoff": "2026-12-09T20:00:00Z",
+   "comp": "European night",
+   "stage": "League phase",
+   "venue": "London",
+   "crowd": 60000,
    "stakes": 0.9
   }
  ],
@@ -544,7 +599,10 @@
    "6 Feb": "6 feb",
    "North London derby": "Derbi del norte de Londres",
    "League": "Liga",
-   "London": "Londres"
+   "London": "Londres",
+   "European night": "Noche europea",
+   "League phase": "Fase de liga",
+   "Barcelona": "Barcelona"
   },
   "fr": {
    "World Club Final": "Finale mondiale des clubs",
@@ -568,7 +626,10 @@
    "6 Feb": "6 févr.",
    "North London derby": "Derby du nord de Londres",
    "League": "Championnat",
-   "London": "Londres"
+   "London": "Londres",
+   "European night": "Soirée européenne",
+   "League phase": "Phase de ligue",
+   "Barcelona": "Barcelone"
   },
   "it": {
    "World Club Final": "Finale mondiale per club",
@@ -592,7 +653,10 @@
    "6 Feb": "6 feb",
    "North London derby": "Derby del nord di Londra",
    "League": "Campionato",
-   "London": "Londra"
+   "London": "Londra",
+   "European night": "Notte europea",
+   "League phase": "Fase a campionato",
+   "Barcelona": "Barcellona"
   },
   "pt": {
    "World Club Final": "Final Mundial de Clubes",
@@ -617,7 +681,10 @@
    "6 Feb": "6 fev",
    "North London derby": "Clássico do norte de Londres",
    "League": "Liga",
-   "London": "Londres"
+   "London": "Londres",
+   "European night": "Noite europeia",
+   "League phase": "Fase de liga",
+   "Barcelona": "Barcelona"
   },
   "de": {
    "World Club Final": "Klub-Weltfinale",
@@ -641,7 +708,10 @@
    "6 Feb": "6 Feb.",
    "North London derby": "Nordlondon-Derby",
    "League": "Liga",
-   "London": "London"
+   "London": "London",
+   "European night": "Europäische Nacht",
+   "League phase": "Ligaphase",
+   "Barcelona": "Barcelona"
   },
   "tr": {
    "World Club Final": "Dünya Kulüpler Finali",
@@ -666,7 +736,10 @@
    "6 Feb": "6 Şub",
    "North London derby": "Kuzey Londra derbisi",
    "League": "Lig",
-   "London": "Londra"
+   "London": "Londra",
+   "European night": "Avrupa gecesi",
+   "League phase": "Lig aşaması",
+   "Barcelona": "Barselona"
   },
   "ar": {
    "World Club Final": "نهائي الأندية العالمي",
@@ -694,7 +767,10 @@
    "6 Feb": "6 فبراير",
    "North London derby": "ديربي شمال لندن",
    "League": "الدوري",
-   "London": "لندن"
+   "London": "لندن",
+   "European night": "ليلة أوروبية",
+   "League phase": "مرحلة الدوري",
+   "Barcelona": "برشلونة"
   }
  }
 }
