@@ -1,5 +1,117 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Whistle: Referee Simulator</title>
-<meta http-equiv="refresh" content="0; url=/whistle/"><link rel="canonical" href="https://branopodcast.github.io/whistle/">
-</head><body><a href="/whistle/">Whistle: Referee Simulator</a></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brano Games: free mobile games for Android</title>
+<meta name="description" content="Brano Games makes small, polished mobile games: Soccer Referee Simulator &amp; VAR, Sunfall Siege, Cliff Diving, HeliScue, Ducky Bridges and Storybook Sort. Free on Google Play.">
+<meta property="og:title" content="Brano Games">
+<meta property="og:description" content="Small, polished mobile games. Free on Google Play.">
+<meta property="og:image" content="https://branopodcast.github.io/whistle/img/feature_graphic.jpg">
+<meta property="og:url" content="https://branopodcast.github.io/">
+<link rel="canonical" href="https://branopodcast.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23e3262d'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#111;--mute:#5d6170;--red:#e3262d;--line:#e8e8ec;--card:#fff;--bg:#f6f6f8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;padding:22px 20px}
+.logo{display:inline-flex;flex-direction:column;align-items:flex-start;text-decoration:none;line-height:1}
+.logo b{font-size:40px;font-weight:900;letter-spacing:-1.5px;color:#000}
+.logo b i{display:inline-block;width:.24em;height:.24em;border-radius:50%;background:var(--red);margin-left:.06em}
+.logo small{font-size:12.5px;font-weight:700;letter-spacing:.52em;margin-top:5px;padding-left:2px}
+.top nav a{font-weight:600;text-decoration:none;margin-left:22px;color:var(--mute)}
+.top nav a:hover{color:var(--ink)}
+.hero{padding:56px 0 44px}
+.hero h1{font-size:clamp(34px,5.4vw,56px);line-height:1.05;letter-spacing:-1.5px;margin:0 0 14px;font-weight:900}
+.hero h1 span{color:var(--red)}
+.hero p{font-size:19px;color:var(--mute);margin:0;max-width:36em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-bottom:56px}
+.game{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.game:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.08)}
+.game .head{display:flex;gap:16px;align-items:center;margin-bottom:14px}
+.game img{width:84px;height:84px;border-radius:20px;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.game h2{font-size:20px;line-height:1.2;margin:0;font-weight:800;letter-spacing:-.3px}
+.game .tag{font-size:13px;font-weight:600;color:var(--red);margin-top:4px;text-transform:uppercase;letter-spacing:.06em}
+.game p{margin:0 0 18px;color:var(--mute);flex:1}
+.play{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#000;color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:12px}
+.play:hover{background:var(--red)}
+.play svg{width:18px;height:18px}
+.more{margin-top:12px;font-size:14px;color:var(--mute);min-height:22px}
+.more a{margin-right:14px}
+.all{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:56px}
+.all h2{margin:0 0 4px;font-size:22px;font-weight:800}
+.all p{margin:0;color:var(--mute)}
+footer{border-top:1px solid var(--line);background:#fff;padding:26px 0 36px;color:var(--mute);font-size:14px}
+footer a{margin-right:18px}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.grid{grid-template-columns:1fr}.top nav{display:none}.hero{padding:38px 0 30px}.all{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="logo" href="/" aria-label="Brano Games home"><b>brano<i></i></b><small>GAMES</small></a>
+  <nav><a href="#games">Games</a><a href="mailto:brano.trademark@gmail.com">Contact</a></nav>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Small games,<br>made with <span>care.</span></h1>
+    <p>We make free mobile games you can pick up in seconds: referee a match, smash a castle, nail a cliff dive. All of them are on Google Play.</p>
+  </section>
+
+  <section class="grid" id="games" aria-label="Our games">
+    <article class="game">
+      <div class="head"><img src="img/games/whistle.jpg" alt="Soccer Referee Simulator &amp; VAR icon"><div><h2>Soccer Referee Simulator &amp; VAR</h2><div class="tag">Sports</div></div></div>
+      <p>Be the soccer referee: red cards, penalties, VAR reviews and a whole referee career.</p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.soccermania.whistle&amp;referrer=utm_source%3Dbranogames"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg> Get it on Google Play</a>
+      <div class="more"><a href="/whistle/">Game page</a><a href="/whistle/privacy.html">Privacy</a></div>
+    </article>
+    <article class="game">
+      <div class="head"><img src="img/games/sunfallsiege.jpg" alt="Sunfall Siege icon"><div><h2>Sunfall Siege: Catapult Castle</h2><div class="tag">Physics</div></div></div>
+      <p>Swing the trebuchet and smash castles in a physics destruction game. Plays offline.</p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.branogames.sunfallsiege&amp;referrer=utm_source%3Dbranogames"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg> Get it on Google Play</a>
+      <div class="more"></div>
+    </article>
+    <article class="game">
+      <div class="head"><img src="img/games/highdiving.jpg" alt="Cliff Diving icon"><div><h2>Cliff Diving: High Dive Game</h2><div class="tag">Sports</div></div></div>
+      <p>Flip off real cliffs in a one-finger high diving game. Rip a splash-free entry!</p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.branogames.highdiving&amp;referrer=utm_source%3Dbranogames"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg> Get it on Google Play</a>
+      <div class="more"><a href="/cliffdiving/">Game page</a><a href="/cliffdiving/privacy.html">Privacy</a></div>
+    </article>
+    <article class="game">
+      <div class="head"><img src="img/games/heliscue.jpg" alt="HeliScue icon"><div><h2>HeliScue: Helicopter Rescue</h2><div class="tag">Action</div></div></div>
+      <p>A pixel rescue chopper game: winch flood, storm and sea survivors with rope physics.</p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.branogames.heliscue&amp;referrer=utm_source%3Dbranogames"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg> Get it on Google Play</a>
+      <div class="more"></div>
+    </article>
+    <article class="game">
+      <div class="head"><img src="img/games/duckybridges.jpg" alt="Ducky Bridges icon"><div><h2>Ducky Bridges: Hashi Puzzle</h2><div class="tag">Puzzle</div></div></div>
+      <p>Connect islands and rescue cute ducks! A cozy logic puzzle and daily brain test.</p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.branogames.duckybridges&amp;referrer=utm_source%3Dbranogames"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg> Get it on Google Play</a>
+      <div class="more"><a href="/ducky-bridges/">Game page</a><a href="/ducky-bridges/privacy.html">Privacy</a></div>
+    </article>
+    <article class="game">
+      <div class="head"><img src="img/games/storybooksort.jpg" alt="Storybook Sort icon"><div><h2>Storybook Sort: Card Solitaire</h2><div class="tag">Puzzle</div></div></div>
+      <p>Sort cute picture cards into categories in this cozy, relaxing solitaire puzzle.</p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.branogames.storybooksort&amp;referrer=utm_source%3Dbranogames"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg> Get it on Google Play</a>
+      <div class="more"><a href="/storybook-sort/privacy.html">Privacy</a></div>
+    </article>
+  </section>
+
+  <section class="all">
+    <div><h2>All our games on Google Play</h2><p>See every Brano Games title, ratings and updates in one place.</p></div>
+    <a class="play" href="https://play.google.com/store/apps/dev?id=7563486060338350910"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg> Brano Games on Google Play</a>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <a href="https://play.google.com/store/apps/dev?id=7563486060338350910">Google Play</a>
+  <a href="mailto:brano.trademark@gmail.com">Contact</a>
+  <p>© 2026 Brano Games</p>
+</div></footer>
+</body>
+</html>
