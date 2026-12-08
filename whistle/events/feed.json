@@ -5,7 +5,7 @@
  "id": "whistle.events",
  "name": "Whistle events",
  "author": "Whistle",
- "updated": "2026-12-01T12:30:00Z",
+ "updated": "2026-12-08T12:30:00Z",
  "description": "Big Matches and event tournaments.",
  "teams": [
   {
@@ -548,7 +548,11 @@
    "stage": "League",
    "venue": "London",
    "crowd": 62000,
-   "stakes": 0.9
+   "stakes": 0.9,
+   "result": {
+    "home": 1,
+    "away": 1
+   }
   },
   {
    "id": "barca-manchester-2026",
