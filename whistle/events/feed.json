@@ -5,7 +5,7 @@
  "id": "whistle.events",
  "name": "Whistle events",
  "author": "Whistle",
- "updated": "2026-12-11T02:00:00Z",
+ "updated": "2026-12-11T04:00:00Z",
  "description": "Big Matches and event tournaments.",
  "teams": [
   {
@@ -500,6 +500,122 @@
     "Morgan",
     "Bailey"
    ]
+  },
+  {
+   "id": "milan-blue",
+   "name": "Milan Blue",
+   "short": "MBU",
+   "rating": 86,
+   "edge": 0.5,
+   "kit": {
+    "shirt": "#0068a8",
+    "shorts": "#111111",
+    "accent": "#111111"
+   },
+   "names": [
+    "Rossi",
+    "Russo",
+    "Ferrari",
+    "Esposito",
+    "Bianchi",
+    "Romano",
+    "Colombo",
+    "Ricci",
+    "Marino",
+    "Greco",
+    "Bruno",
+    "Gallo",
+    "Conti",
+    "De Luca",
+    "Costa"
+   ]
+  },
+  {
+   "id": "munich-red",
+   "name": "Munich Red",
+   "short": "MRU",
+   "rating": 91,
+   "edge": 0.45,
+   "kit": {
+    "shirt": "#dc052d",
+    "shorts": "#ffffff",
+    "accent": "#0066b2"
+   },
+   "names": [
+    "Müller",
+    "Schmidt",
+    "Schneider",
+    "Fischer",
+    "Weber",
+    "Meyer",
+    "Wagner",
+    "Becker",
+    "Schulz",
+    "Hoffmann",
+    "Koch",
+    "Richter",
+    "Klein",
+    "Wolf",
+    "Neumann"
+   ]
+  },
+  {
+   "id": "lisbon-green",
+   "name": "Lisbon Green",
+   "short": "LGR",
+   "rating": 80,
+   "edge": 0.5,
+   "kit": {
+    "shirt": "#00844b",
+    "shorts": "#ffffff",
+    "accent": "#ffffff"
+   },
+   "names": [
+    "Silva",
+    "Santos",
+    "Ferreira",
+    "Pereira",
+    "Oliveira",
+    "Costa",
+    "Rodrigues",
+    "Martins",
+    "Jesus",
+    "Sousa",
+    "Fernandes",
+    "Gonçalves",
+    "Gomes",
+    "Lopes",
+    "Marques"
+   ]
+  },
+  {
+   "id": "istanbul-red",
+   "name": "Istanbul Red",
+   "short": "IRD",
+   "rating": 79,
+   "edge": 0.6,
+   "kit": {
+    "shirt": "#a90432",
+    "shorts": "#a90432",
+    "accent": "#fdb913"
+   },
+   "names": [
+    "Yılmaz",
+    "Kaya",
+    "Demir",
+    "Şahin",
+    "Çelik",
+    "Yıldız",
+    "Yıldırım",
+    "Öztürk",
+    "Aydın",
+    "Özdemir",
+    "Arslan",
+    "Doğan",
+    "Kılıç",
+    "Aslan",
+    "Çetin"
+   ]
   }
  ],
  "tournaments": [
@@ -618,6 +734,50 @@
      "away": "manchester-red"
     }
    ]
+  },
+  {
+   "id": "champions-nights-2027",
+   "name": "Champions Nights",
+   "year": 2027,
+   "host": "Europe",
+   "description": "The last two European nights of the league phase. Referee four giant ties before the real matches are played.",
+   "var": true,
+   "knockout": false,
+   "crowd": 60000,
+   "fixtures": [
+    {
+     "id": "il",
+     "stage": "League phase",
+     "date": "19 Jan",
+     "venue": "Milan",
+     "home": "milan-blue",
+     "away": "liverpool-red"
+    },
+    {
+     "id": "ub",
+     "stage": "League phase",
+     "date": "20 Jan",
+     "venue": "Manchester",
+     "home": "manchester-red",
+     "away": "munich-red"
+    },
+    {
+     "id": "sb",
+     "stage": "League phase",
+     "date": "20 Jan",
+     "venue": "Lisbon",
+     "home": "lisbon-green",
+     "away": "barcelona"
+    },
+    {
+     "id": "pg",
+     "stage": "League phase",
+     "date": "27 Jan",
+     "venue": "Paris",
+     "home": "paris",
+     "away": "istanbul-red"
+    }
+   ]
   }
  ],
  "events": [
@@ -638,6 +798,12 @@
    "tournament": "istanbul-super-cup-2027",
    "start": "2027-02-01",
    "end": "2027-02-06"
+  },
+  {
+   "id": "champions-nights",
+   "tournament": "champions-nights-2027",
+   "start": "2027-01-19",
+   "end": "2027-01-27"
   }
  ],
  "bigMatches": [
@@ -772,6 +938,50 @@
    "venue": "London",
    "crowd": 60000,
    "stakes": 0.95
+  },
+  {
+   "id": "inter-liverpool-2027",
+   "home": "milan-blue",
+   "away": "liverpool-red",
+   "kickoff": "2027-01-19T20:00:00Z",
+   "comp": "Champions night",
+   "stage": "League phase",
+   "venue": "Milan",
+   "crowd": 70000,
+   "stakes": 0.9
+  },
+  {
+   "id": "united-bayern-2027",
+   "home": "manchester-red",
+   "away": "munich-red",
+   "kickoff": "2027-01-20T20:00:00Z",
+   "comp": "Champions night",
+   "stage": "League phase",
+   "venue": "Manchester",
+   "crowd": 74000,
+   "stakes": 0.95
+  },
+  {
+   "id": "sporting-barca-2027",
+   "home": "lisbon-green",
+   "away": "barcelona",
+   "kickoff": "2027-01-20T20:00:00Z",
+   "comp": "Champions night",
+   "stage": "League phase",
+   "venue": "Lisbon",
+   "crowd": 50000,
+   "stakes": 0.85
+  },
+  {
+   "id": "paris-galatasaray-2027",
+   "home": "paris",
+   "away": "istanbul-red",
+   "kickoff": "2027-01-27T20:00:00Z",
+   "comp": "Champions night",
+   "stage": "League phase",
+   "venue": "Paris",
+   "crowd": 47000,
+   "stakes": 0.85
   }
  ],
  "i18n": {
@@ -811,7 +1021,18 @@
    "Festive clash": "Duelo festivo",
    "Title clash": "Duelo por el título",
    "Liverpool": "Liverpool",
-   "Manchester": "Mánchester"
+   "Manchester": "Mánchester",
+   "Champions Nights": "Noches de campeones",
+   "The last two European nights of the league phase. Referee four giant ties before the real matches are played.": "Las dos últimas noches europeas de la fase de liga. Arbitra cuatro duelos gigantes antes de que se jueguen los partidos reales.",
+   "19 Jan": "19 ene",
+   "20 Jan": "20 ene",
+   "27 Jan": "27 ene",
+   "Champions night": "Noche de campeones",
+   "Milan": "Milán",
+   "Munich": "Múnich",
+   "Lisbon": "Lisboa",
+   "Paris": "París",
+   "Europe": "Europa"
   },
   "fr": {
    "World Club Final": "Finale mondiale des clubs",
@@ -846,7 +1067,18 @@
    "Festive clash": "Choc de fêtes",
    "Title clash": "Choc pour le titre",
    "Liverpool": "Liverpool",
-   "Manchester": "Manchester"
+   "Manchester": "Manchester",
+   "Champions Nights": "Nuits des champions",
+   "The last two European nights of the league phase. Referee four giant ties before the real matches are played.": "Les deux dernières soirées européennes de la phase de ligue. Arbitrez quatre chocs géants avant les vrais matchs.",
+   "19 Jan": "19 janv.",
+   "20 Jan": "20 janv.",
+   "27 Jan": "27 janv.",
+   "Champions night": "Soirée de champions",
+   "Milan": "Milan",
+   "Munich": "Munich",
+   "Lisbon": "Lisbonne",
+   "Paris": "Paris",
+   "Europe": "Europe"
   },
   "it": {
    "World Club Final": "Finale mondiale per club",
@@ -881,7 +1113,18 @@
    "Festive clash": "Sfida natalizia",
    "Title clash": "Sfida per il titolo",
    "Liverpool": "Liverpool",
-   "Manchester": "Manchester"
+   "Manchester": "Manchester",
+   "Champions Nights": "Notti dei campioni",
+   "The last two European nights of the league phase. Referee four giant ties before the real matches are played.": "Le ultime due notti europee della fase a campionato. Arbitra quattro sfide giganti prima che si giochino le partite vere.",
+   "19 Jan": "19 gen",
+   "20 Jan": "20 gen",
+   "27 Jan": "27 gen",
+   "Champions night": "Notte dei campioni",
+   "Milan": "Milano",
+   "Munich": "Monaco di Baviera",
+   "Lisbon": "Lisbona",
+   "Paris": "Parigi",
+   "Europe": "Europa"
   },
   "pt": {
    "World Club Final": "Final Mundial de Clubes",
@@ -917,7 +1160,18 @@
    "Festive clash": "Duelo de fim de ano",
    "Title clash": "Duelo pelo título",
    "Liverpool": "Liverpool",
-   "Manchester": "Manchester"
+   "Manchester": "Manchester",
+   "Champions Nights": "Noites de campeões",
+   "The last two European nights of the league phase. Referee four giant ties before the real matches are played.": "As duas últimas noites europeias da fase de liga. Apite quatro confrontos gigantes antes de os jogos reais acontecerem.",
+   "19 Jan": "19 jan",
+   "20 Jan": "20 jan",
+   "27 Jan": "27 jan",
+   "Champions night": "Noite de campeões",
+   "Milan": "Milão",
+   "Munich": "Munique",
+   "Lisbon": "Lisboa",
+   "Paris": "Paris",
+   "Europe": "Europa"
   },
   "de": {
    "World Club Final": "Klub-Weltfinale",
@@ -952,7 +1206,18 @@
    "Festive clash": "Festtags-Kracher",
    "Title clash": "Titelduell",
    "Liverpool": "Liverpool",
-   "Manchester": "Manchester"
+   "Manchester": "Manchester",
+   "Champions Nights": "Champions-Nächte",
+   "The last two European nights of the league phase. Referee four giant ties before the real matches are played.": "Die letzten beiden europäischen Abende der Ligaphase. Pfeif vier Riesenduelle, bevor die echten Spiele stattfinden.",
+   "19 Jan": "19 Jan.",
+   "20 Jan": "20 Jan.",
+   "27 Jan": "27 Jan.",
+   "Champions night": "Champions-Abend",
+   "Milan": "Mailand",
+   "Munich": "München",
+   "Lisbon": "Lissabon",
+   "Paris": "Paris",
+   "Europe": "Europa"
   },
   "tr": {
    "World Club Final": "Dünya Kulüpler Finali",
@@ -988,7 +1253,18 @@
    "Festive clash": "Yılbaşı mücadelesi",
    "Title clash": "Şampiyonluk mücadelesi",
    "Liverpool": "Liverpool",
-   "Manchester": "Manchester"
+   "Manchester": "Manchester",
+   "Champions Nights": "Şampiyonlar Geceleri",
+   "The last two European nights of the league phase. Referee four giant ties before the real matches are played.": "Lig aşamasının son iki Avrupa gecesi. Gerçek maçlar oynanmadan önce dört dev karşılaşmayı yönet.",
+   "19 Jan": "19 Oca",
+   "20 Jan": "20 Oca",
+   "27 Jan": "27 Oca",
+   "Champions night": "Şampiyonlar gecesi",
+   "Milan": "Milano",
+   "Munich": "Münih",
+   "Lisbon": "Lizbon",
+   "Paris": "Paris",
+   "Europe": "Avrupa"
   },
   "ar": {
    "World Club Final": "نهائي الأندية العالمي",
@@ -1027,7 +1303,18 @@
    "Festive clash": "قمة الأعياد",
    "Title clash": "قمة اللقب",
    "Liverpool": "ليفربول",
-   "Manchester": "مانشستر"
+   "Manchester": "مانشستر",
+   "Champions Nights": "ليالي الأبطال",
+   "The last two European nights of the league phase. Referee four giant ties before the real matches are played.": "آخر ليلتين أوروبيتين في مرحلة الدوري. أدِر أربع مواجهات عملاقة قبل أن تُلعب المباريات الحقيقية.",
+   "19 Jan": "19 يناير",
+   "20 Jan": "20 يناير",
+   "27 Jan": "27 يناير",
+   "Champions night": "ليلة الأبطال",
+   "Milan": "ميلانو",
+   "Munich": "ميونخ",
+   "Lisbon": "لشبونة",
+   "Paris": "باريس",
+   "Europe": "أوروبا"
   }
  }
 }
