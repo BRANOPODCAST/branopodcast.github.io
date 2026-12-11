@@ -5,7 +5,7 @@
  "id": "whistle.events",
  "name": "Whistle events",
  "author": "Whistle",
- "updated": "2026-12-08T12:30:00Z",
+ "updated": "2026-12-11T02:00:00Z",
  "description": "Big Matches and event tournaments.",
  "teams": [
   {
@@ -413,6 +413,93 @@
     "Stone",
     "Reid"
    ]
+  },
+  {
+   "id": "manchester-red",
+   "name": "Manchester Red",
+   "short": "MRE",
+   "rating": 86,
+   "edge": 0.5,
+   "kit": {
+    "shirt": "#da291c",
+    "shorts": "#ffffff",
+    "accent": "#111111"
+   },
+   "names": [
+    "Ward",
+    "Morgan",
+    "Bailey",
+    "Price",
+    "Russell",
+    "Fisher",
+    "Gray",
+    "Lloyd",
+    "Chapman",
+    "Owen",
+    "Harris",
+    "Clarke",
+    "Wright",
+    "Mitchell",
+    "Cooper"
+   ]
+  },
+  {
+   "id": "liverpool-red",
+   "name": "Liverpool Red",
+   "short": "LRE",
+   "rating": 88,
+   "edge": 0.5,
+   "kit": {
+    "shirt": "#c8102e",
+    "shorts": "#c8102e",
+    "accent": "#ffffff"
+   },
+   "names": [
+    "Mitchell",
+    "Cooper",
+    "Ward",
+    "Morgan",
+    "Bailey",
+    "Price",
+    "Russell",
+    "Fisher",
+    "Gray",
+    "Lloyd",
+    "Chapman",
+    "Owen",
+    "Harris",
+    "Clarke",
+    "Wright"
+   ]
+  },
+  {
+   "id": "london-blue",
+   "name": "London Blue",
+   "short": "LBL",
+   "rating": 85,
+   "edge": 0.5,
+   "kit": {
+    "shirt": "#034694",
+    "shorts": "#034694",
+    "accent": "#ffffff"
+   },
+   "names": [
+    "Price",
+    "Russell",
+    "Fisher",
+    "Gray",
+    "Lloyd",
+    "Chapman",
+    "Owen",
+    "Harris",
+    "Clarke",
+    "Wright",
+    "Mitchell",
+    "Cooper",
+    "Ward",
+    "Morgan",
+    "Bailey"
+   ]
   }
  ],
  "tournaments": [
@@ -495,6 +582,42 @@
      "away": "W:sf2"
     }
    ]
+  },
+  {
+   "id": "holiday-derby-week-2026",
+   "name": "Holiday Derby Week",
+   "year": 2026,
+   "host": "London",
+   "description": "Three festive blockbusters in two days. Referee each tie before the real match is played.",
+   "var": true,
+   "knockout": false,
+   "crowd": 60000,
+   "fixtures": [
+    {
+     "id": "lp",
+     "stage": "League",
+     "date": "19 Dec",
+     "venue": "Liverpool",
+     "home": "liverpool-red",
+     "away": "london-white"
+    },
+    {
+     "id": "bs",
+     "stage": "League",
+     "date": "19 Dec",
+     "venue": "Barcelona",
+     "home": "barcelona",
+     "away": "san-sebastian"
+    },
+    {
+     "id": "au",
+     "stage": "League",
+     "date": "20 Dec",
+     "venue": "London",
+     "home": "london-red",
+     "away": "manchester-red"
+    }
+   ]
   }
  ],
  "events": [
@@ -503,6 +626,12 @@
    "tournament": "world-club-final-2026",
    "start": "2026-11-28",
    "end": "2026-12-16"
+  },
+  {
+   "id": "holiday-derby-week",
+   "tournament": "holiday-derby-week-2026",
+   "start": "2026-12-18",
+   "end": "2026-12-28"
   },
   {
    "id": "istanbul-super-cup",
@@ -537,7 +666,11 @@
    "stage": "Last round",
    "venue": "Rio de Janeiro",
    "crowd": 70000,
-   "stakes": 0.95
+   "stakes": 0.95,
+   "result": {
+    "home": 0,
+    "away": 0
+   }
   },
   {
    "id": "north-london-derby-2026",
@@ -563,7 +696,11 @@
    "stage": "League phase",
    "venue": "Barcelona",
    "crowd": 90000,
-   "stakes": 0.85
+   "stakes": 0.85,
+   "result": {
+    "home": 2,
+    "away": 1
+   }
   },
   {
    "id": "london-madrid-2026",
@@ -574,7 +711,67 @@
    "stage": "League phase",
    "venue": "London",
    "crowd": 60000,
+   "stakes": 0.9,
+   "result": {
+    "home": 2,
+    "away": 4
+   }
+  },
+  {
+   "id": "wcf-challenger-2026",
+   "home": "pretoria",
+   "away": "sao-paulo-green",
+   "kickoff": "2026-12-12T17:00:00Z",
+   "comp": "World Club Final",
+   "stage": "Semi-final",
+   "venue": "Doha",
+   "crowd": 45000,
+   "stakes": 0.9,
+   "knockout": true
+  },
+  {
+   "id": "city-chelsea-2026",
+   "home": "manchester-blue",
+   "away": "london-blue",
+   "kickoff": "2026-12-12T17:30:00Z",
+   "comp": "Title clash",
+   "stage": "League",
+   "venue": "Manchester",
+   "crowd": 55000,
    "stakes": 0.9
+  },
+  {
+   "id": "liverpool-spurs-2026",
+   "home": "liverpool-red",
+   "away": "london-white",
+   "kickoff": "2026-12-19T17:30:00Z",
+   "comp": "Festive clash",
+   "stage": "League",
+   "venue": "Liverpool",
+   "crowd": 60000,
+   "stakes": 0.9
+  },
+  {
+   "id": "barca-sebastian-2026",
+   "home": "barcelona",
+   "away": "san-sebastian",
+   "kickoff": "2026-12-19T20:00:00Z",
+   "comp": "Festive clash",
+   "stage": "League",
+   "venue": "Barcelona",
+   "crowd": 90000,
+   "stakes": 0.8
+  },
+  {
+   "id": "arsenal-united-2026",
+   "home": "london-red",
+   "away": "manchester-red",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "comp": "Festive clash",
+   "stage": "League",
+   "venue": "London",
+   "crowd": 60000,
+   "stakes": 0.95
   }
  ],
  "i18n": {
@@ -606,7 +803,15 @@
    "London": "Londres",
    "European night": "Noche europea",
    "League phase": "Fase de liga",
-   "Barcelona": "Barcelona"
+   "Barcelona": "Barcelona",
+   "Holiday Derby Week": "Semana de derbis festivos",
+   "Three festive blockbusters in two days. Referee each tie before the real match is played.": "Tres grandes partidos festivos en dos días. Arbitra cada duelo antes de que se juegue el partido real.",
+   "19 Dec": "19 dic",
+   "20 Dec": "20 dic",
+   "Festive clash": "Duelo festivo",
+   "Title clash": "Duelo por el título",
+   "Liverpool": "Liverpool",
+   "Manchester": "Mánchester"
   },
   "fr": {
    "World Club Final": "Finale mondiale des clubs",
@@ -633,7 +838,15 @@
    "London": "Londres",
    "European night": "Soirée européenne",
    "League phase": "Phase de ligue",
-   "Barcelona": "Barcelone"
+   "Barcelona": "Barcelone",
+   "Holiday Derby Week": "Semaine des derbys de fêtes",
+   "Three festive blockbusters in two days. Referee each tie before the real match is played.": "Trois chocs de fêtes en deux jours. Arbitrez chaque match avant que le vrai match ne soit joué.",
+   "19 Dec": "19 déc.",
+   "20 Dec": "20 déc.",
+   "Festive clash": "Choc de fêtes",
+   "Title clash": "Choc pour le titre",
+   "Liverpool": "Liverpool",
+   "Manchester": "Manchester"
   },
   "it": {
    "World Club Final": "Finale mondiale per club",
@@ -660,7 +873,15 @@
    "London": "Londra",
    "European night": "Notte europea",
    "League phase": "Fase a campionato",
-   "Barcelona": "Barcellona"
+   "Barcelona": "Barcellona",
+   "Holiday Derby Week": "Settimana dei derby di Natale",
+   "Three festive blockbusters in two days. Referee each tie before the real match is played.": "Tre grandi sfide natalizie in due giorni. Arbitra ogni sfida prima che si giochi la partita vera.",
+   "19 Dec": "19 dic",
+   "20 Dec": "20 dic",
+   "Festive clash": "Sfida natalizia",
+   "Title clash": "Sfida per il titolo",
+   "Liverpool": "Liverpool",
+   "Manchester": "Manchester"
   },
   "pt": {
    "World Club Final": "Final Mundial de Clubes",
@@ -688,7 +909,15 @@
    "London": "Londres",
    "European night": "Noite europeia",
    "League phase": "Fase de liga",
-   "Barcelona": "Barcelona"
+   "Barcelona": "Barcelona",
+   "Holiday Derby Week": "Semana dos clássicos de fim de ano",
+   "Three festive blockbusters in two days. Referee each tie before the real match is played.": "Três grandes jogos de fim de ano em dois dias. Apite cada confronto antes de o jogo real acontecer.",
+   "19 Dec": "19 dez",
+   "20 Dec": "20 dez",
+   "Festive clash": "Duelo de fim de ano",
+   "Title clash": "Duelo pelo título",
+   "Liverpool": "Liverpool",
+   "Manchester": "Manchester"
   },
   "de": {
    "World Club Final": "Klub-Weltfinale",
@@ -715,7 +944,15 @@
    "London": "London",
    "European night": "Europäische Nacht",
    "League phase": "Ligaphase",
-   "Barcelona": "Barcelona"
+   "Barcelona": "Barcelona",
+   "Holiday Derby Week": "Festtags-Derbywoche",
+   "Three festive blockbusters in two days. Referee each tie before the real match is played.": "Drei Festtags-Kracher in zwei Tagen. Pfeif jedes Spiel, bevor das echte Spiel stattfindet.",
+   "19 Dec": "19 Dez.",
+   "20 Dec": "20 Dez.",
+   "Festive clash": "Festtags-Kracher",
+   "Title clash": "Titelduell",
+   "Liverpool": "Liverpool",
+   "Manchester": "Manchester"
   },
   "tr": {
    "World Club Final": "Dünya Kulüpler Finali",
@@ -743,7 +980,15 @@
    "London": "Londra",
    "European night": "Avrupa gecesi",
    "League phase": "Lig aşaması",
-   "Barcelona": "Barselona"
+   "Barcelona": "Barselona",
+   "Holiday Derby Week": "Yılbaşı Derbi Haftası",
+   "Three festive blockbusters in two days. Referee each tie before the real match is played.": "İki günde üç büyük yılbaşı maçı. Gerçek maç oynanmadan önce her karşılaşmayı sen yönet.",
+   "19 Dec": "19 Ara",
+   "20 Dec": "20 Ara",
+   "Festive clash": "Yılbaşı mücadelesi",
+   "Title clash": "Şampiyonluk mücadelesi",
+   "Liverpool": "Liverpool",
+   "Manchester": "Manchester"
   },
   "ar": {
    "World Club Final": "نهائي الأندية العالمي",
@@ -774,7 +1019,15 @@
    "London": "لندن",
    "European night": "ليلة أوروبية",
    "League phase": "مرحلة الدوري",
-   "Barcelona": "برشلونة"
+   "Barcelona": "برشلونة",
+   "Holiday Derby Week": "أسبوع ديربيات الأعياد",
+   "Three festive blockbusters in two days. Referee each tie before the real match is played.": "ثلاث مباريات كبرى في يومين. أدِر كل مباراة قبل أن تُلعب المباراة الحقيقية.",
+   "19 Dec": "19 ديسمبر",
+   "20 Dec": "20 ديسمبر",
+   "Festive clash": "قمة الأعياد",
+   "Title clash": "قمة اللقب",
+   "Liverpool": "ليفربول",
+   "Manchester": "مانشستر"
   }
  }
 }
