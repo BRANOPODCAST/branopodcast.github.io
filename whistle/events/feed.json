@@ -5,7 +5,7 @@
  "id": "whistle.events",
  "name": "Whistle events",
  "author": "Whistle",
- "updated": "2026-12-11T04:00:00Z",
+ "updated": "2026-12-12T21:00:00Z",
  "description": "Big Matches and event tournaments.",
  "teams": [
   {
@@ -651,7 +651,7 @@
      "date": "12 Dec",
      "venue": "Doha",
      "home": "pretoria",
-     "away": "W:playoff"
+     "away": "sao-paulo-green"
     },
     {
      "id": "final",
@@ -659,7 +659,7 @@
      "date": "16 Dec",
      "venue": "Doha",
      "home": "paris",
-     "away": "W:semi"
+     "away": "pretoria"
     }
    ]
   },
@@ -893,7 +893,15 @@
    "venue": "Doha",
    "crowd": 45000,
    "stakes": 0.9,
-   "knockout": true
+   "knockout": true,
+   "result": {
+    "home": 0,
+    "away": 0,
+    "pens": [
+     5,
+     4
+    ]
+   }
   },
   {
    "id": "city-chelsea-2026",
@@ -904,7 +912,11 @@
    "stage": "League",
    "venue": "Manchester",
    "crowd": 55000,
-   "stakes": 0.9
+   "stakes": 0.9,
+   "result": {
+    "home": 3,
+    "away": 3
+   }
   },
   {
    "id": "liverpool-spurs-2026",
