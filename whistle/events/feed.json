@@ -5,7 +5,7 @@
  "id": "whistle.events",
  "name": "Whistle events",
  "author": "Whistle",
- "updated": "2026-12-12T21:00:00Z",
+ "updated": "2026-12-15T12:30:00Z",
  "description": "Big Matches and event tournaments.",
  "teams": [
   {
@@ -616,6 +616,93 @@
     "Aslan",
     "Çetin"
    ]
+  },
+  {
+   "id": "vancouver-white",
+   "name": "Vancouver White",
+   "short": "VWH",
+   "rating": 72,
+   "edge": 0.6,
+   "kit": {
+    "shirt": "#ffffff",
+    "shorts": "#ffffff",
+    "accent": "#00245d"
+   },
+   "names": [
+    "Brooks",
+    "Foster",
+    "Reid",
+    "Murray",
+    "Grant",
+    "Hughes",
+    "Bell",
+    "Ross",
+    "Kelly",
+    "Fraser",
+    "Cole",
+    "Webb",
+    "Stone",
+    "Hart",
+    "Lane"
+   ]
+  },
+  {
+   "id": "new-england-blue",
+   "name": "New England Blue",
+   "short": "NEB",
+   "rating": 71,
+   "edge": 0.6,
+   "kit": {
+    "shirt": "#0a2240",
+    "shorts": "#0a2240",
+    "accent": "#c8102e"
+   },
+   "names": [
+    "Parker",
+    "Collins",
+    "Hayes",
+    "Porter",
+    "Dixon",
+    "Barnes",
+    "Shaw",
+    "Mills",
+    "Gibson",
+    "Knight",
+    "Walsh",
+    "Rowe",
+    "Payne",
+    "Ford",
+    "Day"
+   ]
+  },
+  {
+   "id": "newcastle-black",
+   "name": "Newcastle Black",
+   "short": "NBK",
+   "rating": 82,
+   "edge": 0.55,
+   "kit": {
+    "shirt": "#111111",
+    "shorts": "#111111",
+    "accent": "#ffffff"
+   },
+   "names": [
+    "Armstrong",
+    "Hall",
+    "Dodds",
+    "Rutherford",
+    "Thompson",
+    "Robson",
+    "Nixon",
+    "Hunter",
+    "Bell",
+    "Carr",
+    "Heron",
+    "Lowther",
+    "Tait",
+    "Elliott",
+    "Storey"
+   ]
   }
  ],
  "tournaments": [
@@ -994,6 +1081,29 @@
    "venue": "Paris",
    "crowd": 47000,
    "stakes": 0.85
+  },
+  {
+   "id": "north-america-final-2026",
+   "home": "vancouver-white",
+   "away": "new-england-blue",
+   "kickoff": "2026-12-19T02:00:00Z",
+   "comp": "North American final",
+   "stage": "Final",
+   "venue": "Vancouver",
+   "crowd": 54000,
+   "knockout": true,
+   "stakes": 0.9
+  },
+  {
+   "id": "newcastle-city-2026",
+   "home": "newcastle-black",
+   "away": "manchester-blue",
+   "kickoff": "2026-12-26T20:00:00Z",
+   "comp": "Boxing Day night",
+   "stage": "League",
+   "venue": "Newcastle",
+   "crowd": 52000,
+   "stakes": 0.9
   }
  ],
  "i18n": {
@@ -1044,7 +1154,9 @@
    "Munich": "Múnich",
    "Lisbon": "Lisboa",
    "Paris": "París",
-   "Europe": "Europa"
+   "Europe": "Europa",
+   "North American final": "Final norteamericana",
+   "Boxing Day night": "Noche de Boxing Day"
   },
   "fr": {
    "World Club Final": "Finale mondiale des clubs",
@@ -1090,7 +1202,9 @@
    "Munich": "Munich",
    "Lisbon": "Lisbonne",
    "Paris": "Paris",
-   "Europe": "Europe"
+   "Europe": "Europe",
+   "North American final": "Finale nord-américaine",
+   "Boxing Day night": "Soirée du Boxing Day"
   },
   "it": {
    "World Club Final": "Finale mondiale per club",
@@ -1136,7 +1250,9 @@
    "Munich": "Monaco di Baviera",
    "Lisbon": "Lisbona",
    "Paris": "Parigi",
-   "Europe": "Europa"
+   "Europe": "Europa",
+   "North American final": "Finale nordamericana",
+   "Boxing Day night": "Notte del Boxing Day"
   },
   "pt": {
    "World Club Final": "Final Mundial de Clubes",
@@ -1183,7 +1299,9 @@
    "Munich": "Munique",
    "Lisbon": "Lisboa",
    "Paris": "Paris",
-   "Europe": "Europa"
+   "Europe": "Europa",
+   "North American final": "Final norte-americana",
+   "Boxing Day night": "Noite do Boxing Day"
   },
   "de": {
    "World Club Final": "Klub-Weltfinale",
@@ -1229,7 +1347,9 @@
    "Munich": "München",
    "Lisbon": "Lissabon",
    "Paris": "Paris",
-   "Europe": "Europa"
+   "Europe": "Europa",
+   "North American final": "Nordamerika-Finale",
+   "Boxing Day night": "Boxing-Day-Abend"
   },
   "tr": {
    "World Club Final": "Dünya Kulüpler Finali",
@@ -1276,7 +1396,10 @@
    "Munich": "Münih",
    "Lisbon": "Lizbon",
    "Paris": "Paris",
-   "Europe": "Avrupa"
+   "Europe": "Avrupa",
+   "North American final": "Kuzey Amerika finali",
+   "Boxing Day night": "Boxing Day gecesi",
+   "Vancouver": "Vankuver"
   },
   "ar": {
    "World Club Final": "نهائي الأندية العالمي",
@@ -1326,7 +1449,11 @@
    "Munich": "ميونخ",
    "Lisbon": "لشبونة",
    "Paris": "باريس",
-   "Europe": "أوروبا"
+   "Europe": "أوروبا",
+   "North American final": "نهائي أمريكا الشمالية",
+   "Boxing Day night": "ليلة يوم الملاكمة",
+   "Vancouver": "فانكوفر",
+   "Newcastle": "نيوكاسل"
   }
  }
 }
