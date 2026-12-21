@@ -5,7 +5,7 @@
  "id": "whistle.events",
  "name": "Whistle events",
  "author": "Whistle",
- "updated": "2026-12-15T12:30:00Z",
+ "updated": "2026-12-21T19:30:00Z",
  "description": "Big Matches and event tournaments.",
  "teams": [
   {
@@ -703,6 +703,122 @@
     "Elliott",
     "Storey"
    ]
+  },
+  {
+   "id": "london-redblue",
+   "name": "London Red-Blue",
+   "short": "LRB",
+   "rating": 80,
+   "edge": 0.55,
+   "kit": {
+    "shirt": "#1b458f",
+    "shorts": "#1b458f",
+    "accent": "#c4122e"
+   },
+   "names": [
+    "Mitchell",
+    "Ward",
+    "Lewis",
+    "Turner",
+    "Phillips",
+    "Campbell",
+    "Edwards",
+    "Hill",
+    "Green",
+    "Scott",
+    "Wood",
+    "James",
+    "Baker",
+    "Adams",
+    "Young"
+   ]
+  },
+  {
+   "id": "birmingham-claret",
+   "name": "Birmingham Claret",
+   "short": "BCL",
+   "rating": 84,
+   "edge": 0.5,
+   "kit": {
+    "shirt": "#670e36",
+    "shorts": "#ffffff",
+    "accent": "#95bfe5"
+   },
+   "names": [
+    "Davies",
+    "Watson",
+    "Marshall",
+    "Simpson",
+    "Chapman",
+    "Lloyd",
+    "Harvey",
+    "Hudson",
+    "Holmes",
+    "Matthews",
+    "Owen",
+    "Burke",
+    "Pearce",
+    "Moss",
+    "Fletcher"
+   ]
+  },
+  {
+   "id": "leeds-white",
+   "name": "Leeds White",
+   "short": "LWT",
+   "rating": 78,
+   "edge": 0.55,
+   "kit": {
+    "shirt": "#ffffff",
+    "shorts": "#ffffff",
+    "accent": "#1d428a"
+   },
+   "names": [
+    "Gray",
+    "Lorimer",
+    "Bremner",
+    "Hunter",
+    "Clarke",
+    "Jones",
+    "Reaney",
+    "Madeley",
+    "Cooper",
+    "Charlton",
+    "Sprake",
+    "Yorath",
+    "Bates",
+    "Cherry",
+    "Harte"
+   ]
+  },
+  {
+   "id": "liverpool-blue",
+   "name": "Liverpool Blue",
+   "short": "LBU",
+   "rating": 79,
+   "edge": 0.55,
+   "kit": {
+    "shirt": "#003399",
+    "shorts": "#ffffff",
+    "accent": "#ffffff"
+   },
+   "names": [
+    "Kendall",
+    "Ball",
+    "Harvey",
+    "Royle",
+    "Sharp",
+    "Reid",
+    "Ratcliffe",
+    "Southall",
+    "Stevens",
+    "Sheedy",
+    "Steven",
+    "Gray",
+    "Bracewell",
+    "Mountfield",
+    "Lineker"
+   ]
   }
  ],
  "tournaments": [
@@ -878,7 +994,7 @@
    "id": "holiday-derby-week",
    "tournament": "holiday-derby-week-2026",
    "start": "2026-12-18",
-   "end": "2026-12-28"
+   "end": "2027-01-01"
   },
   {
    "id": "istanbul-super-cup",
@@ -1006,6 +1122,18 @@
    }
   },
   {
+   "id": "north-america-final-2026",
+   "home": "vancouver-white",
+   "away": "new-england-blue",
+   "kickoff": "2026-12-19T02:00:00Z",
+   "comp": "North American final",
+   "stage": "Final",
+   "venue": "Vancouver",
+   "crowd": 54000,
+   "knockout": true,
+   "stakes": 0.9
+  },
+  {
    "id": "liverpool-spurs-2026",
    "home": "liverpool-red",
    "away": "london-white",
@@ -1037,6 +1165,50 @@
    "venue": "London",
    "crowd": 60000,
    "stakes": 0.95
+  },
+  {
+   "id": "newcastle-city-2026",
+   "home": "newcastle-black",
+   "away": "manchester-blue",
+   "kickoff": "2026-12-26T20:00:00Z",
+   "comp": "Boxing Day night",
+   "stage": "League",
+   "venue": "Newcastle",
+   "crowd": 52000,
+   "stakes": 0.9
+  },
+  {
+   "id": "palace-arsenal-2026",
+   "home": "london-redblue",
+   "away": "london-red",
+   "kickoff": "2026-12-27T19:00:00Z",
+   "comp": "Festive clash",
+   "stage": "League",
+   "venue": "London",
+   "crowd": 25000,
+   "stakes": 0.9
+  },
+  {
+   "id": "villa-liverpool-2026",
+   "home": "birmingham-claret",
+   "away": "liverpool-red",
+   "kickoff": "2026-12-30T20:15:00Z",
+   "comp": "Festive clash",
+   "stage": "League",
+   "venue": "Birmingham",
+   "crowd": 42000,
+   "stakes": 0.9
+  },
+  {
+   "id": "leeds-everton-2027",
+   "home": "leeds-white",
+   "away": "liverpool-blue",
+   "kickoff": "2027-01-01T20:00:00Z",
+   "comp": "New Year's night",
+   "stage": "League",
+   "venue": "Leeds",
+   "crowd": 37000,
+   "stakes": 0.8
   },
   {
    "id": "inter-liverpool-2027",
@@ -1081,29 +1253,6 @@
    "venue": "Paris",
    "crowd": 47000,
    "stakes": 0.85
-  },
-  {
-   "id": "north-america-final-2026",
-   "home": "vancouver-white",
-   "away": "new-england-blue",
-   "kickoff": "2026-12-19T02:00:00Z",
-   "comp": "North American final",
-   "stage": "Final",
-   "venue": "Vancouver",
-   "crowd": 54000,
-   "knockout": true,
-   "stakes": 0.9
-  },
-  {
-   "id": "newcastle-city-2026",
-   "home": "newcastle-black",
-   "away": "manchester-blue",
-   "kickoff": "2026-12-26T20:00:00Z",
-   "comp": "Boxing Day night",
-   "stage": "League",
-   "venue": "Newcastle",
-   "crowd": 52000,
-   "stakes": 0.9
   }
  ],
  "i18n": {
@@ -1156,7 +1305,8 @@
    "Paris": "París",
    "Europe": "Europa",
    "North American final": "Final norteamericana",
-   "Boxing Day night": "Noche de Boxing Day"
+   "Boxing Day night": "Noche de Boxing Day",
+   "New Year's night": "Noche de Año Nuevo"
   },
   "fr": {
    "World Club Final": "Finale mondiale des clubs",
@@ -1204,7 +1354,8 @@
    "Paris": "Paris",
    "Europe": "Europe",
    "North American final": "Finale nord-américaine",
-   "Boxing Day night": "Soirée du Boxing Day"
+   "Boxing Day night": "Soirée du Boxing Day",
+   "New Year's night": "Soirée du Nouvel An"
   },
   "it": {
    "World Club Final": "Finale mondiale per club",
@@ -1252,7 +1403,8 @@
    "Paris": "Parigi",
    "Europe": "Europa",
    "North American final": "Finale nordamericana",
-   "Boxing Day night": "Notte del Boxing Day"
+   "Boxing Day night": "Notte del Boxing Day",
+   "New Year's night": "Notte di Capodanno"
   },
   "pt": {
    "World Club Final": "Final Mundial de Clubes",
@@ -1301,7 +1453,8 @@
    "Paris": "Paris",
    "Europe": "Europa",
    "North American final": "Final norte-americana",
-   "Boxing Day night": "Noite do Boxing Day"
+   "Boxing Day night": "Noite do Boxing Day",
+   "New Year's night": "Noite de Ano Novo"
   },
   "de": {
    "World Club Final": "Klub-Weltfinale",
@@ -1349,7 +1502,8 @@
    "Paris": "Paris",
    "Europe": "Europa",
    "North American final": "Nordamerika-Finale",
-   "Boxing Day night": "Boxing-Day-Abend"
+   "Boxing Day night": "Boxing-Day-Abend",
+   "New Year's night": "Neujahrsabend"
   },
   "tr": {
    "World Club Final": "Dünya Kulüpler Finali",
@@ -1399,61 +1553,65 @@
    "Europe": "Avrupa",
    "North American final": "Kuzey Amerika finali",
    "Boxing Day night": "Boxing Day gecesi",
-   "Vancouver": "Vankuver"
+   "Vancouver": "Vankuver",
+   "New Year's night": "Yeni yıl gecesi"
   },
   "ru": {
-    "World Club Final": "Клубный финал мира",
-    "Istanbul Super Cup": "Суперкубок в Стамбуле",
-    "Istanbul": "Стамбул",
-    "Qatar": "Катар",
-    "Doha": "Доха",
-    "South American final": "Финал Южной Америки",
-    "Play-off": "Плей-офф",
-    "Semi-final": "Полуфинал",
-    "Final": "Финал",
-    "South American club final": "Клубный финал Южной Америки",
-    "Brazil final day": "Последний тур в Бразилии",
-    "Last round": "Последний тур",
-    "Rio de Janeiro": "Рио-де-Жанейро",
-    "The champions of each continent meet for one trophy. Referee every round before the real match is played.": "Чемпионы континентов сражаются за один трофей. Отсуди каждый раунд до реального матча.",
-    "Four top Spanish clubs, three nights in Istanbul: two semi-finals, then the final.": "Четыре ведущих испанских клуба, три вечера в Стамбуле: два полуфинала, затем финал.",
-    "28 Nov": "28 нояб.",
-    "9 Dec": "9 дек.",
-    "12 Dec": "12 дек.",
-    "16 Dec": "16 дек.",
-    "2 Feb": "2 февр.",
-    "3 Feb": "3 февр.",
-    "6 Feb": "6 февр.",
-    "North London derby": "Дерби Северного Лондона",
-    "League": "Лига",
-    "London": "Лондон",
-    "European night": "Европейская ночь",
-    "League phase": "Лига: общий этап",
-    "Barcelona": "Барселона",
-    "Holiday Derby Week": "Неделя праздничных дерби",
-    "Three festive blockbusters in two days. Referee each tie before the real match is played.": "Три праздничных хита за два дня. Отсуди каждый матч до реальной игры.",
-    "19 Dec": "19 дек.",
-    "20 Dec": "20 дек.",
-    "Festive clash": "Праздничный матч",
-    "Title clash": "Битва за титул",
-    "Liverpool": "Ливерпуль",
-    "Manchester": "Манчестер",
-    "Champions Nights": "Ночи чемпионов",
-    "The last two European nights of the league phase. Referee four giant ties before the real matches are played.": "Последние два европейских вечера общего этапа. Отсуди четыре гигантских матча до реальных игр.",
-    "19 Jan": "19 янв.",
-    "20 Jan": "20 янв.",
-    "27 Jan": "27 янв.",
-    "Champions night": "Ночь чемпионов",
-    "Milan": "Милан",
-    "Munich": "Мюнхен",
-    "Lisbon": "Лиссабон",
-    "Paris": "Париж",
-    "Europe": "Европа",
-    "North American final": "Финал Северной Америки",
-    "Boxing Day night": "Ночь после Рождества",
-    "Vancouver": "Ванкувер",
-    "Montevideo": "Монтевидео",
-    "Newcastle": "Ньюкасл"
+   "World Club Final": "Клубный финал мира",
+   "Istanbul Super Cup": "Суперкубок в Стамбуле",
+   "Istanbul": "Стамбул",
+   "Qatar": "Катар",
+   "Doha": "Доха",
+   "South American final": "Финал Южной Америки",
+   "Play-off": "Плей-офф",
+   "Semi-final": "Полуфинал",
+   "Final": "Финал",
+   "South American club final": "Клубный финал Южной Америки",
+   "Brazil final day": "Последний тур в Бразилии",
+   "Last round": "Последний тур",
+   "Rio de Janeiro": "Рио-де-Жанейро",
+   "The champions of each continent meet for one trophy. Referee every round before the real match is played.": "Чемпионы континентов сражаются за один трофей. Отсуди каждый раунд до реального матча.",
+   "Four top Spanish clubs, three nights in Istanbul: two semi-finals, then the final.": "Четыре ведущих испанских клуба, три вечера в Стамбуле: два полуфинала, затем финал.",
+   "28 Nov": "28 нояб.",
+   "9 Dec": "9 дек.",
+   "12 Dec": "12 дек.",
+   "16 Dec": "16 дек.",
+   "2 Feb": "2 февр.",
+   "3 Feb": "3 февр.",
+   "6 Feb": "6 февр.",
+   "North London derby": "Дерби Северного Лондона",
+   "League": "Лига",
+   "London": "Лондон",
+   "European night": "Европейская ночь",
+   "League phase": "Лига: общий этап",
+   "Barcelona": "Барселона",
+   "Holiday Derby Week": "Неделя праздничных дерби",
+   "Three festive blockbusters in two days. Referee each tie before the real match is played.": "Три праздничных хита за два дня. Отсуди каждый матч до реальной игры.",
+   "19 Dec": "19 дек.",
+   "20 Dec": "20 дек.",
+   "Festive clash": "Праздничный матч",
+   "Title clash": "Битва за титул",
+   "Liverpool": "Ливерпуль",
+   "Manchester": "Манчестер",
+   "Champions Nights": "Ночи чемпионов",
+   "The last two European nights of the league phase. Referee four giant ties before the real matches are played.": "Последние два европейских вечера общего этапа. Отсуди четыре гигантских матча до реальных игр.",
+   "19 Jan": "19 янв.",
+   "20 Jan": "20 янв.",
+   "27 Jan": "27 янв.",
+   "Champions night": "Ночь чемпионов",
+   "Milan": "Милан",
+   "Munich": "Мюнхен",
+   "Lisbon": "Лиссабон",
+   "Paris": "Париж",
+   "Europe": "Европа",
+   "North American final": "Финал Северной Америки",
+   "Boxing Day night": "Ночь после Рождества",
+   "Vancouver": "Ванкувер",
+   "Montevideo": "Монтевидео",
+   "Newcastle": "Ньюкасл",
+   "New Year's night": "Новогодний матч",
+   "Birmingham": "Бирмингем",
+   "Leeds": "Лидс"
   },
   "ar": {
    "World Club Final": "نهائي الأندية العالمي",
@@ -1507,7 +1665,10 @@
    "North American final": "نهائي أمريكا الشمالية",
    "Boxing Day night": "ليلة يوم الملاكمة",
    "Vancouver": "فانكوفر",
-   "Newcastle": "نيوكاسل"
+   "Newcastle": "نيوكاسل",
+   "New Year's night": "ليلة رأس السنة",
+   "Birmingham": "برمنغهام",
+   "Leeds": "ليدز"
   }
  }
 }
