@@ -5,7 +5,7 @@
  "id": "whistle.events",
  "name": "Whistle events",
  "author": "Whistle",
- "updated": "2026-12-21T19:30:00Z",
+ "updated": "2026-12-21T23:05:00Z",
  "description": "Big Matches and event tournaments.",
  "teams": [
   {
@@ -1131,7 +1131,11 @@
    "venue": "Vancouver",
    "crowd": 54000,
    "knockout": true,
-   "stakes": 0.9
+   "stakes": 0.9,
+   "result": {
+    "home": 1,
+    "away": 0
+   }
   },
   {
    "id": "liverpool-spurs-2026",
@@ -1142,7 +1146,11 @@
    "stage": "League",
    "venue": "Liverpool",
    "crowd": 60000,
-   "stakes": 0.9
+   "stakes": 0.9,
+   "result": {
+    "home": 2,
+    "away": 1
+   }
   },
   {
    "id": "barca-sebastian-2026",
@@ -1153,7 +1161,11 @@
    "stage": "League",
    "venue": "Barcelona",
    "crowd": 90000,
-   "stakes": 0.8
+   "stakes": 0.8,
+   "result": {
+    "home": 3,
+    "away": 0
+   }
   },
   {
    "id": "arsenal-united-2026",
@@ -1164,7 +1176,11 @@
    "stage": "League",
    "venue": "London",
    "crowd": 60000,
-   "stakes": 0.95
+   "stakes": 0.95,
+   "result": {
+    "home": 3,
+    "away": 2
+   }
   },
   {
    "id": "newcastle-city-2026",
