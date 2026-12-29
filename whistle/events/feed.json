@@ -5,7 +5,7 @@
  "id": "whistle.events",
  "name": "Whistle events",
  "author": "Whistle",
- "updated": "2026-12-22T19:10:00Z",
+ "updated": "2026-12-29T07:45:00Z",
  "description": "Big Matches and event tournaments.",
  "teams": [
   {
@@ -1191,7 +1191,11 @@
    "stage": "League",
    "venue": "Newcastle",
    "crowd": 52000,
-   "stakes": 0.9
+   "stakes": 0.9,
+   "result": {
+    "home": 1,
+    "away": 2
+   }
   },
   {
    "id": "palace-arsenal-2026",
@@ -1202,7 +1206,11 @@
    "stage": "League",
    "venue": "London",
    "crowd": 25000,
-   "stakes": 0.9
+   "stakes": 0.9,
+   "result": {
+    "home": 1,
+    "away": 1
+   }
   },
   {
    "id": "villa-liverpool-2026",
